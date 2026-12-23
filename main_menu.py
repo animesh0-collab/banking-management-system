@@ -1,9 +1,6 @@
 import random
-from operations import create_account
-from operations import deposit
-from operations import withdraw
-from operations import check_balance
-from operations import trans_history
+from create_acc import create_account
+
 
 
     

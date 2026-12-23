@@ -8,10 +8,13 @@ def create_account():
     while True:
 
         namee =input("Enter the account holder's name:").strip()
-        initial_amt = input("Enter initial deposit:")   
+           
         if not namee.replace(" ","").isalpha():
             print("Enter a valid username")
             continue
+        break
+    while True:
+        initial_amt = input("Enter initial deposit:")
         if not initial_amt.isdigit():
             print("Enter a valid amount")
             continue
